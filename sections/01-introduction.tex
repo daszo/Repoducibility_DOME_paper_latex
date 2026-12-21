@@ -1,0 +1,23 @@
+\section{Introduction}
+\label{sec:introduction}
+
+% Rough draft: only transcription, spelling and grammar fixed. Wording is still the author's own.
+
+Generative retrieval is a novel method that combines the indexing and retrieval steps, in contrast to other search methods like BM25 or dense vector retrieval, which index separately from search.
+Generative retrieval has shown competitive results in search; however, there are still many challenges to overcome.
+One of these challenges is that the indexing step is very compute-intensive, which makes it hard to add new documents.
+
+Many methods have proposed solutions to this issue, but many of them rely on a separate or growing model size or storage to add more knowledge to the model.
+In practice, however, this leads to an inconsistent model size.
+To circumvent this, we need to look at the model editing framework.
+These methods tend to edit certain factoids in the model, which is different from adding documents.
+This is where the DOME model comes in: it proposes a method for adding new documents to an existing generative retrieval model.
+However, it has not yet been shown to work on large edits.
+Furthermore, real datasets are not static and need continual updates, which is where this paper comes in.
+
+To explore continual learning, we pose the following research questions:
+% TODO: make these proper RQs, maybe an enumerate list.
+RQ1: Does left-side multiplicative orthogonal matrix updating work better than summation?
+RQ2: Does DOME hold up in sequential edits?
+RQ3: Does layer selection influence the performance?
+% TODO (author's notes from the draft): maybe why starting with larger layers fails; maybe also golden layers, which carries a risk.

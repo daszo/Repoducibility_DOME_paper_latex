@@ -1,0 +1,228 @@
+Bibliography for the paper, processed by BibTeX with ACM-Reference-Format.bst.
+
+How to cite in the .tex files (natbib, numeric style):
+  \cite{key}      gives [1]
+  \citet{key}     gives Author et al. [1]   (use when the author is part of the sentence)
+  \citep{key}     gives [1]
+  \cite{a,b,c}    gives [1-3]
+
+Rules (ACM BibTeX guide, https://www.acm.org/publications/authors/bibtex-formatting,
+and docs/acmart/15-bibliography.md):
+  - Give a doi field whenever the work has one: doi = {10.1145/...}, without https://doi.org/.
+  - Give the full venue name in booktitle or journal, not only the acronym.
+  - Write all authors; ACM's style shortens the list itself.
+  - Protect capitals that must stay capitals with braces: {BERT}, {SIGIR}.
+  - Software and datasets: use the software or dataset entry type (supported by acmart).
+  - Preprints: the misc entry type with eprint, archivePrefix = {arXiv}, primaryClass.
+  - Keys: firstauthorlastnameYEARfirstword, e.g. smith2024dense.
+  - Text outside an entry is ignored by BibTeX, which is why these notes work.
+    Do not put an at sign in these notes: BibTeX would read it as an entry.
+
+Entry shapes, copy and fill in (replace "TYPE:" with an at sign to make one an entry):
+
+TYPE:inproceedings{lastname2024word,
+  author    = {Last, First and Other, Second},
+  title     = {Title of the Paper},
+  booktitle = {Proceedings of the 47th International ACM SIGIR Conference on Research and Development in Information Retrieval},
+  series    = {SIGIR '24},
+  year      = {2024},
+  pages     = {1--10},
+  publisher = {Association for Computing Machinery},
+  address   = {New York, NY, USA},
+  doi       = {10.1145/XXXXXXX.XXXXXXX},
+}
+
+TYPE:article{lastname2024journal,
+  author  = {Last, First and Other, Second},
+  title   = {Title of the Article},
+  journal = {ACM Transactions on Information Systems},
+  volume  = {42},
+  number  = {1},
+  year    = {2024},
+  pages   = {1--30},
+  doi     = {10.1145/XXXXXXX},
+}
+
+TYPE:misc{lastname2024arxiv,
+  author        = {Last, First},
+  title         = {Title of the Preprint},
+  year          = {2024},
+  eprint        = {2401.00000},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.IR},
+}
+
+TYPE:software{lastname2024code,
+  author  = {Last, First},
+  title   = {Name of the Code Repository},
+  year    = {2024},
+  url     = {https://github.com/owner/repo},
+  version = {1.0},
+}
+
+==================== Entries ====================
+@inproceedings{shen2026genrecedit,
+    author = {Shen, Chenglei and Shi, Teng and Yu, Weijie and Zhang, Xiao and Xu
+              , Jun},
+    title = {GenRecEdit: Adapting Model Editing for Generative Recommendation
+             with Cold-Start Items},
+    year = {2026},
+    isbn = {9798400725999},
+    publisher = {Association for Computing Machinery},
+    address = {New York, NY, USA},
+    url = {https://doi.org/10.1145/3805712.3809662},
+    doi = {10.1145/3805712.3809662},
+    booktitle = {Proceedings of the 49th International ACM SIGIR Conference on
+                 Research and Development in Information Retrieval},
+    pages = {1601–1611},
+    numpages = {11},
+    keywords = {generative recommendation, cold-start collapse, model editing},
+    location = {Melbourne, VIC, Australia},
+    series = {SIGIR '26},
+}
+@inproceedings{mekonnen2026parametric,
+    author = {Mekonnen, Kidist Amde and Tang, Yubao and de Rijke, Maarten},
+    title = {A Parametric Memory Head for Continual Generative Retrieval},
+    year = {2026},
+    isbn = {9798400725999},
+    publisher = {Association for Computing Machinery},
+    address = {New York, NY, USA},
+    url = {https://doi.org/10.1145/3805712.3809725},
+    doi = {10.1145/3805712.3809725},
+    booktitle = {Proceedings of the 49th International ACM SIGIR Conference on
+                 Research and Development in Information Retrieval},
+    pages = {1347–1358},
+    numpages = {12},
+    keywords = {generative information retrieval, dynamic indexing, continual
+                learning, catastrophic forgetting, sparse memory},
+    location = {Melbourne, VIC, Australia},
+    series = {SIGIR '26},
+}
+@inproceedings{chen2023continual,
+    author = {Chen, Jiangui and Zhang, Ruqing and Guo, Jiafeng and de Rijke,
+              Maarten and Chen, Wei and Fan, Yixing and Cheng, Xueqi},
+    title = {Continual Learning for Generative Retrieval over Dynamic Corpora},
+    year = {2023},
+    isbn = {9798400701245},
+    publisher = {Association for Computing Machinery},
+    address = {New York, NY, USA},
+    url = {https://doi.org/10.1145/3583780.3614821},
+    doi = {10.1145/3583780.3614821},
+    booktitle = {Proceedings of the 32nd ACM International Conference on
+                 Information and Knowledge Management},
+    pages = {306–315},
+    numpages = {10},
+    keywords = {document increment, generative retrieval, product quantization},
+    location = {Birmingham, United Kingdom},
+    series = {CIKM '23},
+}
+@inproceedings{huynh2025mixlora,
+    title = "{M}ix{L}o{RA}-{DSI}: Dynamically Expandable Mixture-of-{L}o{RA}
+             Experts for Rehearsal-Free Generative Retrieval over Dynamic Corpora
+             ",
+    author = "Huynh, Tuan-Luc and Vu, Thuy-Trang and Wang, Weiqing and Le, Trung
+              and Ga{\v{s}}evi{\'c}, Dragan and Li, Yuan-Fang and Do, Thanh-Toan",
+    editor = "Christodoulopoulos, Christos and Chakraborty, Tanmoy and Rose,
+              Carolyn and Peng, Violet",
+    booktitle = "Proceedings of the 2025 Conference on Empirical Methods in
+                 Natural Language Processing",
+    month = nov,
+    year = "2025",
+    address = "Suzhou, China",
+    publisher = "Association for Computational Linguistics",
+    url = "https://aclanthology.org/2025.emnlp-main.20/",
+    doi = "10.18653/v1/2025.emnlp-main.20",
+    pages = "380--396",
+    ISBN = "979-8-89176-332-6",
+}
+
+@inproceedings{kishore2023incdsi,
+    title = {{I}nc{DSI}: Incrementally Updatable Document Retrieval},
+    author = {Kishore, Varsha and Wan, Chao and Lovelace, Justin and Artzi, Yoav
+              and Weinberger, Kilian Q.},
+    booktitle = {Proceedings of the 40th International Conference on Machine
+                 Learning},
+    pages = {17122--17134},
+    year = {2023},
+    editor = {Krause, Andreas and Brunskill, Emma and Cho, Kyunghyun and
+              Engelhardt, Barbara and Sabato, Sivan and Scarlett, Jonathan},
+    volume = {202},
+    series = {Proceedings of Machine Learning Research},
+    month = {23--29 Jul},
+    publisher = {PMLR},
+    pdf = {https://proceedings.mlr.press/v202/kishore23a/kishore23a.pdf},
+    url = {https://proceedings.mlr.press/v202/kishore23a.html},
+}
+@inproceedings{mehta2023dsi,
+    title = "{DSI}++: Updating Transformer Memory with New Documents",
+    author = "Mehta, Sanket Vaibhav and Gupta, Jai and Tay, Yi and Dehghani,
+              Mostafa and Tran, Vinh Q. and Rao, Jinfeng and Najork, Marc and
+              Strubell, Emma and Metzler, Donald",
+    editor = "Bouamor, Houda and Pino, Juan and Bali, Kalika",
+    booktitle = "Proceedings of the 2023 Conference on Empirical Methods in
+                 Natural Language Processing",
+    month = dec,
+    year = "2023",
+    address = "Singapore",
+    publisher = "Association for Computational Linguistics",
+    url = "https://aclanthology.org/2023.emnlp-main.510/",
+    doi = "10.18653/v1/2023.emnlp-main.510",
+    pages = "8198--8213",
+}
+@inproceedings{wang2024wise,
+    author = {Wang, Peng and Li, Zexi and Zhang, Ningyu and Xu, Ziwen and Yao,
+              Yunzhi and Jiang, Yong and Xie, Pengjun and Huang, Fei and Chen,
+              Huajun},
+    booktitle = {Advances in Neural Information Processing Systems},
+    doi = {10.52202/079017-1703},
+    editor = {A. Globerson and L. Mackey and D. Belgrave and A. Fan and U.
+              Paquet and J. Tomczak and C. Zhang},
+    pages = {53764--53797},
+    publisher = {Curran Associates, Inc.},
+    title = {WISE: Rethinking the Knowledge Memory for Lifelong Model Editing of
+             Large Language Models},
+    url = {
+           https://proceedings.neurips.cc/paper_files/paper/2024/file/60960ad78868fce5c165295fbd895060-Paper-Conference.pdf
+           },
+    volume = {37},
+    year = {2024},
+}
+@inproceedings{huynh2025promptdsi,
+    author = "Huynh, Tuan-Luc and Vu, Thuy-Trang and Wang, Weiqing and Wei,
+              Yinwei and Le, Trung and Ga{\v{s}}evi{\'c}, Dragan and Li,
+              Yuan-Fang and Do, Thanh-Toan",
+    editor = "Ribeiro, Rita P. and Pfahringer, Bernhard and Japkowicz, Nathalie
+              and Larra{\~{n}}aga, Pedro and Jorge, Al{\'i}pio M. and Soares,
+              Carlos and Abreu, Pedro H. and Gama, Jo{\~a}o",
+    title = "PromptDSI: Prompt-Based Rehearsal-Free Continual Learning for
+             Document Retrieval",
+    booktitle = "Machine Learning and Knowledge Discovery in Databases. Research
+                 Track",
+    year = "2025",
+    publisher = "Springer Nature Switzerland",
+    address = "Cham",
+    pages = "383--401",
+    isbn = "978-3-032-06109-6",
+    doi = "10.1007/978-3-032-06109-6_22",
+    series = "Lecture Notes in Computer Science",
+    volume = "16019",
+}
+@inproceedings{zhang2026model,
+    author = {Zhang, Zhen and Wang, Zihan and Ma, Xinyu and Wang, Shuaiqiang and
+              Yin, Dawei and Xin, Xin and Ren, Pengjie and de Rijke, Maarten and
+              Ren, Zhaochun},
+    title = {Model Editing for New Document Integration in Generative
+             Information Retrieval},
+    year = {2026},
+    isbn = {9798400723070},
+    publisher = {Association for Computing Machinery},
+    address = {New York, NY, USA},
+    url = {https://doi.org/10.1145/3774904.3792178},
+    doi = {10.1145/3774904.3792178},
+    booktitle = {Proceedings of the ACM Web Conference 2026},
+    pages = {1993–2003},
+    numpages = {11},
+    keywords = {model editing, generative retrieval},
+    location = {Dubai, United Arab Emirates},
+    series = {WWW '26},
+}

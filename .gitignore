@@ -1,0 +1,38 @@
+# Local reference docs
+docs/acm-accepted-latex-packages.md
+
+# LaTeX build output
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.lof
+*.log
+*.lot
+*.out
+*.run.xml
+*.synctex.gz
+*.synctex(busy)
+*.toc
+*.nav
+*.snm
+*.vrb
+*.xdv
+*.dvi
+_minted*/
+build/
+
+# Built PDF of the paper (figure PDFs are kept)
+/main.pdf
+
+# Editor and OS files
+*~
+*.swp
+.DS_Store
+
+# Local Claude context and extracted docs
+CLAUDE.md
+docs/acmart/
+docs/template/
