@@ -1,5 +1,7 @@
 # Local reference docs
 docs/acm-accepted-latex-packages.md
+docs/generative-retrieval-reading-list.md
+docs/references-to-add.md
 
 # LaTeX build output
 *.aux

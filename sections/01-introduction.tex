@@ -1,19 +1,46 @@
 \section{Introduction}
 \label{sec:introduction}
 
-% Rough draft: only transcription, spelling and grammar fixed. Wording is still the author's own.
+% Rough draft: streamlined, wording is still the author's own.
+% Quoted text below marks the author's paraphrases. Before submission: quotation marks only
+% for exact words from a source; a paraphrase gets a citation and no quotation marks.
 
-Generative retrieval is a novel method that combines the indexing and retrieval steps, in contrast to other search methods like BM25 or dense vector retrieval, which index separately from search.
-Generative retrieval has shown competitive results in search; however, there are still many challenges to overcome.
+Generative retrieval is a novel method that combines the indexing and retrieval steps, in contrast to other search methods like BM25 or dense vector retrieval, which index separately from search \citep{tay2022transformer}.
+% TODO cite (not in references.bib yet, see docs/references-to-add.md): BM25 robertson2009probabilistic, dense retrieval karpukhin2020dense.
+``Combining indexing and retrieval makes the task end-to-end optimisable, which potentially allows the model to perform better than methods that keep these two steps separate.''
+Generative retrieval has shown competitive results in search \citep{wang2022neural,bevilacqua2022autoregressive,li2025from}; however, there are still many challenges to overcome.
+
 One of these challenges is that the indexing step is very compute-intensive, which makes it hard to add new documents.
+One option is fine-tuning the model on the new documents.
+However, this induces catastrophic forgetting: the newly trained documents fill the space of already known information, and the model forgets that information \citep{mehta2023dsi}.
+% TODO cite (not in references.bib yet): mccloskey1989catastrophic, kirkpatrick2017overcoming.
+The longer the model is trained, the more original information it forgets.
+The other option is retraining from scratch, which is very expensive, especially when there are many small updates to the model \citep{pradeep2023how}.
 
 Many methods have proposed solutions to this issue, but many of them rely on a separate or growing model size or storage to add more knowledge to the model.
+Some methods add lookup tables \citep{kishore2023incdsi}.
+Others extend the parameters of the model and select those when needed \citep{huynh2025mixlora}.
+Other methods combine these two \citep{mekonnen2026parametric}.
+There are also methods that relearn only certain parts of the model \citep{chen2023continual}, or learn a prompt \citep{huynh2025promptdsi}.
+% TODO: why is it bad that these methods grow in size?
 In practice, however, this leads to an inconsistent model size.
-To circumvent this, we need to look at the model editing framework.
+
+To circumvent this, we need to look at the model editing framework \citep{wang2024wise,shen2026genrecedit}.
 These methods tend to edit certain factoids in the model, which is different from adding documents.
-This is where the DOME model comes in: it proposes a method for adding new documents to an existing generative retrieval model.
+% TODO cite (not in references.bib yet): ROME meng2022locating, MEMIT meng2023mass.
+This is where DOME \citep{zhang2026model} comes in: it proposes a method for adding new documents to an existing generative retrieval model.
 However, it has not yet been shown to work on large edits.
-Furthermore, real datasets are not static and need continual updates, which is where this paper comes in.
+Furthermore, real datasets are not static and need continual updates \citep{chen2023continual}, which is where this paper comes in.
+
+In this paper, we first reproduce the original DOME experiments \citep{zhang2026model}, and then extend them to larger and continual updates.
+% TODO: maybe add an RQ for the reproduction itself (can DOME's reported results be reproduced?).
+Our research focuses on adding larger datasets, or adding datasets in small updates, and on experimenting with different updating methods, like orthogonal matrix multiplication.
+% TODO cite (not in references.bib yet): OFT qiu2023controlling, if that is where the idea comes from.
+% TODO cite (not in references.bib yet): golden layers paper datta2026golden.
+We have also worked on selecting certain golden layer blocks and training these, or rediscovering the best layers per edit in sequential edits.
+We found that orthogonal matrices do not learn new things well.
+We also found that training the same layers in every sequential edit hampers performance, and that training different layer blocks each time gives the best results, but only in certain settings.
+% TODO: which settings?
 
 To explore continual learning, we pose the following research questions:
 % TODO: make these proper RQs, maybe an enumerate list.
