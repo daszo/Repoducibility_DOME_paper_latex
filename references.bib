@@ -179,6 +179,7 @@ TYPE:software{lastname2024code,
               Paquet and J. Tomczak and C. Zhang},
     pages = {53764--53797},
     publisher = {Curran Associates, Inc.},
+    address = {Red Hook, NY, USA},
     title = {WISE: Rethinking the Knowledge Memory for Lifelong Model Editing of
              Large Language Models},
     url = {
@@ -238,6 +239,7 @@ TYPE:software{lastname2024code,
               and A. Oh},
     pages = {21831--21843},
     publisher = {Curran Associates, Inc.},
+    address = {Red Hook, NY, USA},
     title = {Transformer Memory as a Differentiable Search Index},
     url = {
            https://proceedings.neurips.cc/paper_files/paper/2022/file/892840a6123b5ec99ebaab8be1530fba-Paper-Conference.pdf
@@ -259,6 +261,7 @@ TYPE:software{lastname2024code,
               and A. Oh},
     pages = {25600--25614},
     publisher = {Curran Associates, Inc.},
+    address = {Red Hook, NY, USA},
     title = {A Neural Corpus Indexer for Document Retrieval},
     url = {
            https://proceedings.neurips.cc/paper_files/paper/2022/file/a46156bd3579c3b268108ea6aca71d13-Paper-Conference.pdf
@@ -276,6 +279,7 @@ TYPE:software{lastname2024code,
               and A. Oh},
     pages = {31668--31683},
     publisher = {Curran Associates, Inc.},
+    address = {Red Hook, NY, USA},
     title = {Autoregressive Search Engines: Generating Substrings as Document
              Identifiers},
     url = {
@@ -329,6 +333,7 @@ TYPE:software{lastname2024code,
               and S. Levine},
     pages = {46345--46361},
     publisher = {Curran Associates, Inc.},
+    address = {Red Hook, NY, USA},
     title = {Learning to Tokenize for Generative Retrieval},
     url = {
            https://proceedings.neurips.cc/paper_files/paper/2023/file/91228b942a4528cdae031c1b68b127e8-Paper-Conference.pdf
@@ -403,4 +408,493 @@ TYPE:software{lastname2024code,
     numpages = {62},
     keywords = {Generative Information Retrieval, Generative Document Retrieval,
                 Reliable Response Generation},
+}
+@inproceedings{tang2023semantic,
+    author = {Tang, Yubao and Zhang, Ruqing and Guo, Jiafeng and Chen, Jiangui
+              and Zhu, Zuowei and Wang, Shuaiqiang and Yin, Dawei and Cheng,
+              Xueqi},
+    title = {Semantic-Enhanced Differentiable Search Index Inspired by Learning
+             Strategies},
+    year = {2023},
+    isbn = {9798400701030},
+    publisher = {Association for Computing Machinery},
+    address = {New York, NY, USA},
+    url = {https://doi.org/10.1145/3580305.3599903},
+    doi = {10.1145/3580305.3599903},
+    abstract = {Recently, a new paradigm called Differentiable Search Index
+                (DSI) has been proposed for document retrieval, wherein a
+                sequence-to-sequence model is learned to directly map queries to
+                relevant document identifiers. The key idea behind DSI is to
+                fully parameterize traditional ''index-retrieve'' pipelines
+                within a single neural model, by encoding all documents in the
+                corpus into the model parameters. In essence, DSI needs to
+                resolve two major questions: (1) how to assign an identifier to
+                each document, and (2) how to learn the associations between a
+                document and its identifier. In this work, we propose a
+                Semantic-Enhanced DSI model (SE-DSI) motivated by Learning
+                Strategies in the area of Cognitive Psychology. Our approach
+                advances original DSI in two ways: (1) For the document
+                identifier, we take inspiration from Elaboration Strategies in
+                human learning. Specifically, we assign each document an
+                Elaborative Description based on the query generation technique,
+                which is more meaningful than a string of integers in the
+                original DSI; and (2) For the associations between a document and
+                its identifier, we take inspiration from Rehearsal Strategies in
+                human learning. Specifically, we select fine-grained semantic
+                features from a document as Rehearsal Contents to improve
+                document memorization. Both the offline and online experiments
+                show improved retrieval performance over prevailing baselines.},
+    booktitle = {Proceedings of the 29th ACM SIGKDD Conference on Knowledge
+                 Discovery and Data Mining},
+    pages = {4904–4913},
+    numpages = {10},
+    keywords = {rehearsal strategies, elaboration strategies, dsi},
+    location = {Long Beach, CA, USA},
+    series = {KDD '23},
+}
+@inproceedings{tang2024generative,
+    author = {Tang, Yubao and Zhang, Ruqing and Guo, Jiafeng and de Rijke,
+              Maarten and Chen, Wei and Cheng, Xueqi},
+    title = {Generative Retrieval Meets Multi-Graded Relevance},
+    booktitle = {Advances in Neural Information Processing Systems},
+    volume = {37},
+    pages = {72790--72817},
+    year = {2024},
+    publisher = {Curran Associates, Inc.},
+    address = {Red Hook, NY, USA},
+    doi = {10.52202/079017-2317},
+    url = {https://doi.org/10.52202/079017-2317},
+    location = {Vancouver, Canada},
+}
+@inproceedings{wu2025constrained,
+    author = {Wu, Shiguang and Ren, Zhaochun and Xin, Xin and Yang, Jiyuan and
+              Zhang, Mengqi and Chen, Zhumin and de Rijke, Maarten and Ren,
+              Pengjie},
+    title = {Constrained Auto-Regressive Decoding Constrains Generative
+             Retrieval},
+    year = {2025},
+    isbn = {9798400715921},
+    publisher = {Association for Computing Machinery},
+    address = {New York, NY, USA},
+    url = {https://doi.org/10.1145/3726302.3729934},
+    doi = {10.1145/3726302.3729934},
+    abstract = {Generative retrieval seeks to replace traditional search index
+                data structures with a single large-scale neural network,
+                offering the potential for improved efficiency and seamless
+                integration with generative large language models. As an
+                end-to-end paradigm, generative retrieval adopts a learned
+                differentiable search index to conduct retrieval by directly
+                generating document identifiers through corpus-specific
+                constrained decoding. The generalization capabilities of
+                generative retrieval on out-of-distribution corpora have gathered
+                significant attention. Recent advances primarily focus on the
+                problems arising from training strategies, and addressing them
+                through various learning techniques. However, the fundamental
+                challenges of generalization arising from constrained
+                auto-regressive decoding still remain unexplored and
+                systematically understudied. In this paper, we examine the
+                inherent limitations of constrained auto-regressive generation
+                from two essential perspectives: constraints and beam search. We
+                begin with the Bayes-optimal setting where the generative
+                retrieval model exactly captures the underlying relevance
+                distribution of all possible documents. Then we apply the model
+                to specific corpora by simply adding corpus-specific constraints.
+                Our main findings are two-fold: (i) For the effect of constraints
+                , we derive a lower bound of the error, in terms of the KL
+                divergence between the ground-truth and the model-predicted
+                step-wise marginal distributions. This error arises due to the
+                unawareness of future constraints during generation and is shown
+                to depend on the average Simpson diversity index of the relevance
+                distribution. (ii) For the beam search algorithm used during
+                generation, we reveal that the usage of marginal distributions
+                may not be an ideal approach. Specifically, we prove that for
+                sparse relevance distributions, beam search can achieve perfect
+                top-1 precision but suffer from poor top-k recall performance. To
+                support our theoretical findings, we conduct experiments on
+                synthetic and real-world datasets, validating the existence of
+                the error from adding constraints and the recall performance drop
+                due to beam search. This paper aims to improve our theoretical
+                understanding of the generalization capabilities of the
+                auto-regressive decoding retrieval paradigm, laying a foundation
+                for its limitations and inspiring future advancements toward more
+                robust and generalizable generative retrieval.},
+    booktitle = {Proceedings of the 48th International ACM SIGIR Conference on
+                 Research and Development in Information Retrieval},
+    pages = {2429–2440},
+    numpages = {12},
+    keywords = {beam search, constrained decoding, generative retrieval},
+    location = {Padua, Italy},
+    series = {SIGIR '25},
+}
+@inproceedings{zeng2024planning,
+    author = {Zeng, Hansi and Luo, Chen and Zamani, Hamed},
+    title = {Planning Ahead in Generative Retrieval: Guiding Autoregressive
+             Generation through Simultaneous Decoding},
+    year = {2024},
+    isbn = {9798400704314},
+    publisher = {Association for Computing Machinery},
+    address = {New York, NY, USA},
+    url = {https://doi.org/10.1145/3626772.3657746},
+    doi = {10.1145/3626772.3657746},
+    abstract = {This paper introduces PAG-a novel optimization and decoding
+                approach that guides autoregressive generation of document
+                identifiers in generative retrieval models through simultaneous
+                decoding. To this aim, PAG constructs a set-based and sequential
+                identifier for each document. Motivated by the bag-of-words
+                assumption in information retrieval, the set-based identifier is
+                built on lexical tokens. The sequential identifier, on the other
+                hand, is obtained via quantizing relevance-based representations
+                of documents. Extensive experiments on MSMARCO and TREC Deep
+                Learning Track data reveal that PAG outperforms the
+                state-of-the-art generative retrieval model by a large margin
+                (e.g., 15.6\% MRR improvements on MS MARCO), while achieving 22{
+                \texttimes} speed up in terms of query latency.},
+    booktitle = {Proceedings of the 47th International ACM SIGIR Conference on
+                 Research and Development in Information Retrieval},
+    pages = {469–480},
+    numpages = {12},
+    keywords = {generative retrieval, neural ranking models, ranking
+                optimization},
+    location = {Washington DC, USA},
+    series = {SIGIR '24},
+}
+@inproceedings{zhang2024generative,
+    author = {Zhang, Peitian and Liu, Zheng and Zhou, Yujia and Dou, Zhicheng
+              and Liu, Fangchao and Cao, Zhao},
+    title = {Generative Retrieval via Term Set Generation},
+    year = {2024},
+    isbn = {9798400704314},
+    publisher = {Association for Computing Machinery},
+    address = {New York, NY, USA},
+    url = {https://doi.org/10.1145/3626772.3657797},
+    doi = {10.1145/3626772.3657797},
+    abstract = {Recently, generative retrieval has emerged as a promising
+                alternative to the traditional retrieval paradigms. It assigns
+                each document a unique identifier, known as the DocID, and
+                employs a generative model to directly generate the relevant
+                DocID for the input query. A common choice for the DocID is one
+                or several natural language sequences, e.g. the title, synthetic
+                queries, or n-grams, so that the pre-trained knowledge of the
+                generative model can be effectively utilized. However, a sequence
+                is generated token by token, where only the most likely
+                candidates are kept and the rest are pruned at each decoding step
+                , thus, retrieval fails if any token within the relevant DocID is
+                falsely pruned. What's worse, during decoding, the model can only
+                perceive preceding tokens in the DocID while being blind to
+                subsequent ones, hence is prone to make such errors. To address
+                this problem, we present a novel framework for generative
+                retrieval, dubbed Term-Set Generation (TSGen). Instead of
+                sequences, we use a set of terms as the DocID. The terms are
+                selected based on learned weights from relevance signals, so that
+                they concisely summarize the document's semantics and distinguish
+                it from others. On top of the term-set DocID, we propose a
+                permutation-invariant decoding algorithm, with which the term set
+                can be generated in any permutation yet will always lead to the
+                corresponding document. Remarkably, TSGen perceives all valid
+                terms rather than only the preceding ones at each decoding step.
+                Given the constant decoding space, it can make more reliable
+                decisions due to the broader perspective. TSGen is also resilient
+                to errors: the relevant DocID will not be falsely pruned as long
+                as the decoded term belongs to it. Moreover, TSGen can explore
+                the optimal decoding permutation of the term set on its own,
+                which further improves the likelihood of generating the relevant
+                DocID. Lastly, we design an iterative optimization procedure to
+                incentivize the model to generate the relevant term set in its
+                favorable permutation. We conduct extensive experiments on
+                popular benchmarks of generative retrieval, which validate the
+                effectiveness, the generalizability, the scalability, and the
+                efficiency of TSGen.},
+    booktitle = {Proceedings of the 47th International ACM SIGIR Conference on
+                 Research and Development in Information Retrieval},
+    pages = {458–468},
+    numpages = {11},
+    keywords = {document identification, generative retrieval, term set
+                generation},
+    location = {Washington DC, USA},
+    series = {SIGIR '24},
+}
+@article{zhou2024roger,
+    author = {Zhou, Yujia and Yao, Jing and Dou, Zhicheng and Tu, Yiteng and Wu,
+              Ledell and Chua, Tat-Seng and Wen, Ji-Rong},
+    title = {ROGER: Ranking-Oriented Generative Retrieval},
+    year = {2024},
+    issue_date = {November 2024},
+    publisher = {Association for Computing Machinery},
+    address = {New York, NY, USA},
+    volume = {42},
+    number = {6},
+    issn = {1046-8188},
+    url = {https://doi.org/10.1145/3603167},
+    doi = {10.1145/3603167},
+    abstract = {In recent years, various dense retrieval methods have been
+                developed to improve the performance of search engines with a
+                vectorized index. However, these approaches require a large
+                pre-computed index and have a limited capacity to memorize all
+                semantics in a document within a single vector. To address these
+                issues, researchers have explored end-to-end generative retrieval
+                models that use a seq-to-seq generative model to directly return
+                identifiers of relevant documents. Although these models have
+                been effective, they are often trained with the MLE method. It
+                only encourages the model to assign a high probability to the
+                relevant document identifier, ignoring the relevance comparisons
+                of other documents. This may lead to performance degradation in
+                ranking tasks, where the core is to compare the relevance between
+                documents. To address this issue, we propose a ranking-oriented
+                generative retrieval model that incorporates relevance signals to
+                better estimate the relative relevance of different documents in
+                ranking tasks. Based upon the analysis of the optimization
+                objectives of dense retrieval and generative retrieval, we
+                propose utilizing dense retrieval to provide relevance feedback
+                for generative retrieval. Under an alternate training framework,
+                the generative retrieval model gradually acquires higher-quality
+                ranking signals to optimize the model. Experimental results show
+                that our approach increasing Recall@1 by 12.9\% with respect to
+                the baselines on MS MARCO dataset.},
+    journal = {ACM Trans. Inf. Syst.},
+    month = oct,
+    articleno = {155},
+    numpages = {25},
+    keywords = {Model-based IR, generative model, document retrieval, knowledge
+                distillation, docid representation},
+}
+@inproceedings{decao2021autoregressive,
+    author = {De Cao, Nicola and Izacard, Gautier and Riedel, Sebastian and
+              Petroni, Fabio},
+    title = {Autoregressive Entity Retrieval},
+    booktitle = {9th International Conference on Learning Representations, {ICLR
+                 } 2021, Virtual Event, Austria, May 3-7, 2021},
+    publisher = {OpenReview.net},
+    year = {2021},
+    url = {https://openreview.net/forum?id=5k8F6UU39V},
+}
+@article{gu2026ultraedit,
+    title = {{UltraEdit: Training-, Subject-, and Memory-Free Lifelong Editing
+             in Language Models}},
+    author = {Gu, Xiaojie and Huang, Ziying and Gu, Jia-Chen and Zhang, Kai},
+    journal = {Transactions on Machine Learning Research},
+    year = {2026},
+    url = {https://mlanthology.org/tmlr/2026/gu2026tmlr-ultraedit/},
+}
+
+@article{qiao2026orthoedit,
+    author = {Qiao, Shanbao and Liu, Xuebing and Gupta, Akshat and Na,
+              Seung-Hoon},
+    title = {OrthoEdit: Principled and Stable Knowledge Editing via Orthogonal
+             Subspace Projection},
+    journal = {Transactions of the Association for Computational Linguistics},
+    volume = {14},
+    pages = {1140-1162},
+    year = {2026},
+    month = {06},
+    abstract = {Large language models (LLMs) encode extensive factual knowledge
+                through pretraining, yet often require targeted updates to
+                correct errors, incorporate new information, or revise outdated
+                facts. Recent approaches to knowledge editing, such as
+                projection-based constraints, parameter pruning, and
+                regularization, have proven effective in improving editing
+                accuracy and stability. However, these methods often fail to
+                maintain a clear separation between new edits and existing
+                knowledge, leading to interference and degradation over time. We
+                propose OrthoEdit, a principled framework for stable and scalable
+                knowledge editing that ensures each parameter update is
+                orthogonal to both pre-existing and previously edited knowledge,
+                remains strictly non-interfering and preserving the integrity of
+                prior edits. OrthoEdit enables exact subspace control through
+                three coordinated steps: progressive null space refinement,
+                principal subspace extraction, and orthogonal projection. This
+                yields compact and well-aligned updates that systematically
+                satisfy all accumulated constraints. Comprehensive experiments
+                across diverse models and benchmarks demonstrate that OrthoEdit
+                consistently enhances editing accuracy and robustness while
+                preserving general capabilities—even through extended sequences
+                of batched edits. Our code is available at
+                https://github.com/JoveReCode/OrthoEdit.git.},
+    issn = {2307-387X},
+    doi = {10.1162/TACL.a.700},
+    url = {https://doi.org/10.1162/TACL.a.700},
+    eprint = {
+              https://direct.mit.edu/tacl/article-pdf/doi/10.1162/TACL.a.700/2606975/tacl.a.700.pdf
+              },
+}
+@inproceedings{hu2024wilke,
+    title = "{W}il{KE}: Wise-Layer Knowledge Editor for Lifelong Knowledge
+             Editing",
+    author = "Hu, Chenhui and Cao, Pengfei and Chen, Yubo and Liu, Kang and Zhao
+              , Jun",
+    editor = "Ku, Lun-Wei and Martins, Andre and Srikumar, Vivek",
+    booktitle = "Findings of the {A}ssociation for {C}omputational {L}
+                 inguistics: {ACL} 2024",
+    month = aug,
+    year = "2024",
+    address = "Bangkok, Thailand",
+    publisher = "Association for Computational Linguistics",
+    url = "https://aclanthology.org/2024.findings-acl.207/",
+    doi = "10.18653/v1/2024.findings-acl.207",
+    pages = "3476--3503",
+    abstract = "Knowledge editing aims to rectify inaccuracies in large language
+                models (LLMs) without costly retraining for outdated or erroneous
+                knowledge. However, current knowledge editing methods primarily
+                focus on single editing, failing to meet the requirements for
+                lifelong editing. This study reveals a performance degradation
+                encountered by knowledge editing in lifelong editing,
+                characterized by toxicity buildup and toxicity flash, with the
+                primary cause identified as pattern unmatch. We introduce a
+                knowledge editing approach named Wise-Layer Knowledge Editor
+                (WilKE), which selects editing layer based on the pattern
+                matching degree of editing knowledge across different layers in
+                language models. Experimental results demonstrate that, in
+                lifelong editing, WilKE exhibits an average improvement of 46.2{
+                \%} and 67.8{\%} on editing GPT2-XL and GPT-J relative to
+                state-of-the-art knowledge editing methods.",
+}
+
+@inproceedings{tan2024massive,
+    author = {Tan, Chenmien and Zhang, Ge and Fu, Jie},
+    booktitle = {International Conference on Learning Representations},
+    editor = {B. Kim and Y. Yue and S. Chaudhuri and K. Fragkiadaki and M. Khan
+              and Y. Sun},
+    pages = {54676--54690},
+    title = {Massive Editing for Large Language Models via Meta Learning},
+    url = {
+           https://proceedings.iclr.cc/paper_files/paper/2024/file/f074097f6f186947726ef28819d589e7-Paper-Conference.pdf
+           },
+    volume = {2024},
+    year = {2024},
+}
+
+@inproceedings{li2025reinforced,
+    title = {Reinforced Lifelong Editing for Language Models},
+    author = {Li, Zherui and Jiang, Houcheng and Chen, Hao and Bi, Baolong and
+              Zhou, Zhenhong and Sun, Fei and Fang, Junfeng and Wang, Xiang},
+    booktitle = {Proceedings of the 42nd International Conference on Machine
+                 Learning},
+    pages = {34920--34942},
+    year = {2025},
+    editor = {Singh, Aarti and Fazel, Maryam and Hsu, Daniel and Lacoste-Julien,
+              Simon and Berkenkamp, Felix and Maharaj, Tegan and Wagstaff, Kiri
+              and Zhu, Jerry},
+    volume = {267},
+    series = {Proceedings of Machine Learning Research},
+    month = {13--19 Jul},
+    publisher = {PMLR},
+    pdf = {
+           https://raw.githubusercontent.com/mlresearch/v267/main/assets/li25an/li25an.pdf
+           },
+    url = {https://proceedings.mlr.press/v267/li25an.html},
+    abstract = {Large language models (LLMs) acquire information from
+                pre-training corpora, but their stored knowledge can become
+                inaccurate or outdated over time. Model editing addresses this
+                challenge by modifying model parameters without retraining, and
+                prevalent approaches leverage hypernetworks to generate these
+                parameter updates. However, they face significant challenges in
+                lifelong editing due to their incompatibility with LLM parameters
+                that dynamically change during the editing process. To address
+                this, we observed that hypernetwork-based lifelong editing aligns
+                with reinforcement learning modeling and proposed <b>RLEdit</b>,
+                an RL-based editing method. By treating editing losses as rewards
+                and optimizing hypernetwork parameters at the full knowledge
+                sequence level, we enable it to precisely capture LLM changes and
+                generate appropriate parameter updates. Our extensive empirical
+                evaluation across several LLMs demonstrates that RLEdit
+                outperforms existing methods in lifelong editing with superior
+                effectiveness and efficiency, achieving a <b>59.24%</b>
+                improvement while requiring only <b>2.11%</b> of the time
+                compared to most approaches.},
+}
+@inproceedings{wang2026hiedit,
+    title = "{H}i{E}dit: Lifelong Model Editing with Hierarchical Reinforcement
+             Learning",
+    author = "Wang, Yangfan and Sun, Tianyang and Tang, Chen and Liu, Jie and
+              Cai, Wei and Jiang, Jingchi",
+    editor = "Liakata, Maria and Moreira, Viviane P. and Zhang, Jiajun and
+              Jurgens, David",
+    booktitle = "Proceedings of the 64th Annual Meeting of the {A}ssociation for
+                 {C}omputational {L}inguistics (Volume 1: Long Papers)",
+    month = jul,
+    year = "2026",
+    address = "San Diego, California, United States",
+    publisher = "Association for Computational Linguistics",
+    url = "https://aclanthology.org/2026.acl-long.1855/",
+    doi = "10.18653/v1/2026.acl-long.1855",
+    pages = "39924--39942",
+    ISBN = "979-8-89176-390-6",
+    abstract = "Lifelong model editing (LME) aims to sequentially rectify
+                outdated or inaccurate knowledge in deployed LLMs while
+                minimizing side effects on unrelated inputs. However, existing
+                approaches typically apply parameter perturbations to a static
+                and dense set of LLM layers for all editing instances. This
+                practice is counter-intuitive, as we hypothesize that different
+                pieces of knowledge are stored in distinct layers of the model.
+                Neglecting this layer-wise specificity can impede adaptability in
+                integrating new knowledge and result in catastrophic forgetting
+                for both general and previously edited knowledge. To address this
+                , we propose HiEdit, a hierarchical reinforcement learning
+                framework that adaptively identifies the most knowledge-relevant
+                layers for each editing instance. By enabling dynamic,
+                instance-aware layer selection and incorporating an intrinsic
+                reward for sparsity, HiEdit achieves precise, localized updates.
+                Experiments on various LLMs show that HiEdit boosts the
+                performance of the competitive RLEdit by an average of 8.48{\%}
+                with perturbing only half of the layers per edit. Our code is
+                available at: \url{https://github.com/yangfanww/hiedit}.",
+}
+@inproceedings{hartvigsen2023aging,
+    author = {Hartvigsen, Tom and Sankaranarayanan, Swami and Palangi, Hamid and
+              Kim, Yoon and Ghassemi, Marzyeh},
+    title = {Aging with {GRACE}: Lifelong Model Editing with Discrete Key-Value
+             Adaptors},
+    booktitle = {Advances in Neural Information Processing Systems},
+    volume = {36},
+    pages = {47934--47959},
+    year = {2023},
+    publisher = {Curran Associates, Inc.},
+    address = {Red Hook, NY, USA},
+    doi = {10.52202/075280-2079},
+    url = {https://doi.org/10.52202/075280-2079},
+    location = {New Orleans, LA, USA},
+}
+@article{xu2026multiplicative,
+    title = {Multiplicative Orthogonal Sequential Editing for Language Models},
+    volume = {40},
+    url = {https://ojs.aaai.org/index.php/AAAI/article/view/40707},
+    DOI = {10.1609/aaai.v40i40.40707},
+    abstractNote = {Knowledge editing aims to efficiently modify the internal
+                    knowledge of large language models (LLMs) without
+                    compromising their other capabilities. The prevailing editing
+                    paradigm, which appends an update matrix to the original
+                    parameter matrix, has been shown by some studies to damage
+                    key numerical stability indicators (such as condition number
+                    and norm), thereby reducing editing performance and general
+                    abilities, especially in sequential editing scenario.
+                    Although subsequent methods have made some improvements, they
+                    remain within the additive framework and have not
+                    fundamentally addressed this limitation. To solve this
+                    problem, we analyze it from both statistical and mathematical
+                    perspectives and conclude that multiplying the original
+                    matrix by an orthogonal matrix does not change the numerical
+                    stability of the matrix. Inspired by this, different from the
+                    previous additive editing paradigm, a multiplicative editing
+                    paradigm termed Multiplicative Orthogonal Sequential Editing
+                    (MOSE) is proposed. Specifically, we first derive the matrix
+                    update in the multiplicative form, the new knowledge is then
+                    incorporated into an orthogonal matrix, which is multiplied
+                    by the original parameter matrix. In this way, the numerical
+                    stability of the edited matrix is unchanged, thereby
+                    maintaining editing performance and general abilities. We
+                    compared MOSE with several current knowledge editing methods,
+                    systematically evaluating their impact on both editing
+                    performance and the general abilities across three different
+                    LLMs. Experimental results show that MOSE effectively limits
+                    deviations in the edited parameter matrix and maintains its
+                    numerical stability. Compared to current methods, MOSE
+                    achieves a 12.08% improvement in sequential editing
+                    performance, while retaining 95.73% of general abilities
+                    across downstream tasks.},
+    number = {40},
+    journal = {Proceedings of the AAAI Conference on Artificial Intelligence},
+    author = {Xu, Hao-Xiang and Ma, Jun-Yu and Peng, Ziqi and Sun, Yuhao and
+              Ling, Zhen-Hua and Gu, Jia-Chen},
+    year = {2026},
+    month = {Mar.},
+    pages = {34124–34132},
 }

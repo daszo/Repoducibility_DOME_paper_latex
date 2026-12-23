@@ -1,4 +1,55 @@
-\section{The Original Work}
-\label{sec:original-work}
+\section{DOME}
+\label{sec:DOME}
 
-TODO: the method and the claims of the original paper that this study tests.
+% TODO: the method and the claims of the original paper that this study tests.
+
+\iffalse
+% TODO: What are their claims
+what does DOME claim.
+what does it value
+why does it split both signals
+and why does it detect layers like this
+
+I think it is because you are not changing anything but adding something.
+
+
+\fi
+
+DOME \citep{zhang2026model} starts from the observation that a trained generative retrieval model already captures the semantics of new documents, but maps them to document identifiers (docIDs) only approximately: it predicts parts of a new document's docID, but not the exact sequence.
+% DOME section 4.1, Table 1: 42.3% accuracy on single docID tokens of new documents, 17.3% on complete docIDs.
+Retraining the whole model on the new documents is therefore not necessary.
+Editing a small part of the model is enough to close the gap between the predicted and the true docIDs.
+
+DOME also observes that in generative retrieval, many of the edit vectors are nearly indistinguishable from each other.
+An edit request in generative retrieval is a triplet of a query, the docID prefix generated so far, and the next target token.
+Because the docID vocabulary is small, many different query--prefix pairs share the same target token.
+Trained with one-hot labels, all of these requests are pushed toward that same token, so their edit vectors collide.
+
+DOME adapts the model in three steps.
+First, it selects the layers to edit with average patching.
+It computes the average output representation of each decoder layer on the training data.
+Then, for another set of documents, it replaces each layer's output with this average and measures how much the retrieval performance drops.
+The layer $l$ with the largest impact and the four layers before it, $l-4$ to $l$, are the layers it edits.
+For T5-large, these are decoder layers 14 to 18.
+% This paragraph describes the method as the paper presents it (DOME sections 5.1, 6.1, appendix A.1).
+% The paper does not define "the training data" or "another set of documents".
+% Paper versus official code (scripts/locate_layers.py), for section 4:
+%   1. Data: the code uses 500 training queries of the initial documents (train1.json), and
+%      computes the average and the drop on the same samples, not on another set.
+%   2. Measure: the code measures the drop in probability of the gold docID token, not in
+%      retrieval performance (appendix A.1 also uses the token probability).
+%   3. Selection: the code picks the window of five consecutive layers with the largest summed
+%      drop, not the top layer l with the four layers before it.
+%   4. Paper section 5.3 says "the five layers before the final target layer", which conflicts
+%      with l-4 to l in section 5.1.
+
+Second, it optimizes the edit vectors with a hybrid-label adaptive training strategy, which DOME uses to reduce the collision of edit vectors.
+Instead of the one-hot label of the target token alone, the training target mixes this hard label with the original output distribution of the unedited model, the soft label.
+The soft label differs per query, so requests that share a target token still receive different targets, and their edit vectors become distinguishable.
+The weight of the hard label increases during training, from 0.3 to 1.0 over 50 optimization steps.
+
+Third, it computes the update to the selected layers in closed form, from the keys of the new edit requests, their target values, and key--value pairs from the original corpus.
+The original pairs constrain the update, so that the model keeps its mapping for the documents it already indexed.
+The update is spread over the five layers, scaled by the inverse of each layer's distance to $l$, and applied one layer at a time, from the earliest layer to $l$.
+% Reproduction note: equation 11 also divides the update of layer l itself by its distance;
+% whether that scaling applies to l is unclear in the paper (section 5.3).
